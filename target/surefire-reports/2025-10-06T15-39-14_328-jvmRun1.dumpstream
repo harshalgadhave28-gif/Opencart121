@@ -1,0 +1,3 @@
+# Created at 2025-10-06T15:39:53.263
+Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "takeScreenshot" is null
+

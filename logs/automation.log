@@ -1,0 +1,16 @@
+16:54:47.148 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** starting tc001_AccountRageistrationtest ********
+16:54:48.009 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** clicked on continue button ********
+16:54:48.011 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** validating expectedmsg ********
+17:27:31.502 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** starting tc001_AccountRageistrationtest ********
+17:27:32.264 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** clicked on continue button ********
+17:27:32.264 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** validating expectedmsg ********
+17:37:54.640 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** starting tc001_AccountRageistrationtest ********
+17:37:55.422 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** clicked on continue button ********
+17:37:55.424 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** validating expectedmsg ********
+17:37:57.883 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+17:37:57.883 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+17:38:44.397 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** starting tc001_AccountRageistrationtest ********
+17:38:45.437 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** clicked on continue button ********
+17:38:45.437 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** validating expectedmsg ********
+17:38:47.547 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+17:38:47.547 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
